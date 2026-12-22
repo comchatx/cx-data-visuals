@@ -1,0 +1,53 @@
+{
+  "name": "@comchatx/cx-data-visuals",
+  "version": "0.1.0",
+  "description": "Charts what matters in your data, and why.",
+  "license": "MIT",
+  "author": "ComChatX",
+  "comchatx": {
+    "name": "Data Visuals",
+    "nameZh": "数据图解",
+    "about": "从数据中找出重点，并用图表说明判断依据。",
+    "skills": {
+      "find-and-show": {
+        "en": "Tells cx which charts are read accurately, and what data can and can't show.",
+        "zh": "告诉 cx 哪些图表容易看准、数据能说明什么。"
+      }
+    },
+    "section": "extensions",
+    "order": 112,
+    "builds": [
+      "@comchatx/cx-board"
+    ]
+  },
+  "homepage": "https://github.com/comchatx/cx-data-visuals#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/comchatx/cx-data-visuals.git"
+  },
+  "bugs": "https://github.com/comchatx/cx-data-visuals/issues",
+  "keywords": [
+    "pi-package"
+  ],
+  "type": "module",
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "files": [
+    "skills",
+    "README.zh-CN.md",
+    "NOTICE.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "1.7.0",
+    "@types/node": "26.2.0",
+    "typescript": "7.0.2",
+    "vitest": "4.1.11"
+  }
+}
