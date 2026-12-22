@@ -36,6 +36,7 @@ A seller may use a page in many ways: for example, to read a figure once, to che
 
 - **A finding answers a question.** LIDA (Dibia, Microsoft, 2023) writes each goal as a question, a visualization that names the exact fields of the data it uses, and a rationale: why those fields, and what the visualization would show. For a seller the reason might be, for example, what it changes for them: money, stock, the Buy Box, a listing's standing, time.
 - **What a figure means depends on how it was made.** LIDA's summarizer describes each field by its type, the range of a numeric or date field, a few non-empty sample values and the number of distinct values, before it asks for goals. anyviz names more to check: the time grain, the units, how figures were added up, and gaps. Each can change what a figure means.
+- **The same thing can stand on several rows.** Amazon's search term report, for example, breaks a term's figures down by the keyword or target that met it (Amazon Ads API, *Search term reports*), so one search term can have a row for each campaign and match type it met. Whether it ever sold is a statement about all its rows together, not about one.
 - **What the data cannot say is part of the finding.** For example: a gap in the days, a source that covers a limited window, a figure the seller's account does not return. A reader told where the data stops can judge what the finding covers.
 
 ## What the board gives a page
